@@ -1,0 +1,23 @@
+{
+  "name": "ai-daily",
+  "version": "0.1.0",
+  "description": "Three AI developer updates from the last 24 hours",
+  "type": "module",
+  "bin": {
+    "ai-daily": "dist/cli.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepare": "npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "22.15.29",
+    "typescript": "5.9.3"
+  }
+}
